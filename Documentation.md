@@ -132,7 +132,7 @@ Advanced keyboard interaction.
 
 ### keyStyle - The keys you would like to use. Format: {forward: '[key]', backward: '[key]', left: '[key]', right: '[key]', space: `[key]`}
 
-### functions - Functions you would like to run on keypress. For example, when keyStyle.forward is pressed, functions.forward() is run.
+### functions - Functions you would like to run on keypress. For example, when keyStyle.forward is pressed, functions.forward() is run. You can also supply an `any()` function which is triggered every keypress
 
 # `keyReleased(keyStyle, functions)`
 
@@ -142,7 +142,7 @@ Advanced keyboard interaction.
 
 ### keyStyle - The keys you would like to use. Format: {forward: '[key]', backward: '[key]', left: '[key]', right: '[key]', space: `[key]`}
 
-### functions - Functions you would like to run on key release. For example, when keyStyle.forward is released, functions.forward() is run.
+### functions - Functions you would like to run on key release. For example, when keyStyle.forward is released, functions.forward() is run. You can also supply an `any()` function which is triggered every keypress
 
 
 
