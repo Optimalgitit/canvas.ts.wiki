@@ -124,6 +124,28 @@ Runs the passed function with a delay as an argument infinitely
     })
 ```
 
+# `keyPressed(keyStyle, functions)`
+
+Advanced keyboard interaction.
+
+## Arguments
+
+### keyStyle - The keys you would like to use. Format: {forward: '[key]', backward: '[key]', left: '[key]', right: '[key]'}
+
+### functions - Functions you would like to run on keypress. For example, when keyStyle.forward is pressed, functions.forward() is run.
+
+# `keyRe;eased(keyStyle, functions)`
+
+Advanced keyboard interaction.
+
+## Arguments
+
+### keyStyle - The keys you would like to use. Format: {forward: '[key]', backward: '[key]', left: '[key]', right: '[key]'}
+
+### functions - Functions you would like to run on key release. For example, when keyStyle.forward is released, functions.forward() is run.
+
+
+
 # Values
 
 # `middleX`
