@@ -134,7 +134,7 @@ Advanced keyboard interaction.
 
 ### functions - Functions you would like to run on keypress. For example, when keyStyle.forward is pressed, functions.forward() is run.
 
-# `keyRe;eased(keyStyle, functions)`
+# `keyReleased(keyStyle, functions)`
 
 Advanced keyboard interaction.
 
